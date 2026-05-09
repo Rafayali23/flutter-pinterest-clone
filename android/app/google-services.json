@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084244843530",
+    "project_id": "pinterest-49f56",
+    "storage_bucket": "pinterest-49f56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084244843530:android:dc5e300f89a258040c93f3",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT7BQVirBwJRHQuHtDe0jpQSL-arPmh9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,130 @@
+// Auto-generated Audi data: first 100 assets and assigned model names and post timestamps
+class AudiData {
+  static const List<String> images = [
+    'Audi/1000.jpg',
+    'Audi/1003.jpg',
+    'Audi/1008.jpg',
+    'Audi/1020.jpg',
+    'Audi/1022.jpg',
+    'Audi/1025.jpg',
+    'Audi/1027.jpg',
+    'Audi/1038.jpg',
+    'Audi/104.jpg',
+    'Audi/1043.jpg',
+    'Audi/1051.jpg',
+    'Audi/1059.jpg',
+    'Audi/1060.jpg',
+    'Audi/1064.jpg',
+    'Audi/1066.jpg',
+    'Audi/1072.jpg',
+    'Audi/1073.jpg',
+    'Audi/1080.jpg',
+    'Audi/1084.jpg',
+    'Audi/1085.jpg',
+    'Audi/1086.jpg',
+    'Audi/109.jpg',
+    'Audi/1093.jpg',
+    'Audi/1094.jpg',
+    'Audi/1101.jpg',
+    'Audi/1103.jpg',
+    'Audi/1107.jpg',
+    'Audi/1117.jpg',
+    'Audi/1202.jpg',
+    'Audi/1204.jpg',
+    'Audi/1208.jpg',
+    'Audi/1218.jpg',
+    'Audi/1220.jpg',
+    'Audi/1222.jpg',
+    'Audi/1224.jpg',
+    'Audi/1227.jpg',
+    'Audi/1228.jpg',
+    'Audi/1235.jpg',
+    'Audi/1241.jpg',
+    'Audi/1255.jpg',
+    'Audi/1262.jpg',
+    'Audi/1272.jpg',
+    'Audi/1274.jpg',
+    'Audi/1275.jpg',
+    'Audi/1279.jpg',
+    'Audi/1282.jpg',
+    'Audi/1283.jpg',
+    'Audi/1284.jpg',
+    'Audi/1287.jpg',
+    'Audi/1291.jpg',
+    'Audi/1292.jpg',
+    'Audi/1297.jpg',
+    'Audi/1309.jpg',
+    'Audi/1310.jpg',
+    'Audi/1317.jpg',
+    'Audi/1330.jpg',
+    'Audi/1332.jpg',
+    'Audi/1333.jpg',
+    'Audi/1335.jpg',
+    'Audi/1336.jpg',
+    'Audi/134.jpg',
+    'Audi/1347.jpg',
+    'Audi/135.jpg',
+    'Audi/138.jpg',
+    'Audi/141.jpg',
+    'Audi/163.jpg',
+    'Audi/167.jpg',
+    'Audi/176.jpg',
+    'Audi/187.jpg',
+    'Audi/190.jpg',
+    'Audi/195.jpg',
+    'Audi/205.jpg',
+    'Audi/209.jpg',
+    'Audi/213.jpg',
+    'Audi/216.jpg',
+    'Audi/222.jpg',
+    'Audi/23.jpg',
+    'Audi/230.jpg',
+    'Audi/231.jpg',
+    'Audi/232.jpg',
+    'Audi/236.jpg',
+    'Audi/253.jpg',
+    'Audi/257.jpg',
+    'Audi/259.jpg',
+    'Audi/276.jpg',
+    'Audi/279.jpg',
+    'Audi/284.jpg',
+    'Audi/290.jpg',
+    'Audi/303.jpg',
+    'Audi/308.jpg',
+    'Audi/312.jpg',
+    'Audi/313.jpg',
+    'Audi/316.jpg',
+    'Audi/321.jpg',
+    'Audi/349.jpg',
+    'Audi/355.jpg',
+    'Audi/356.jpg',
+    'Audi/360.jpg',
+    'Audi/364.jpg',
+    'Audi/382.jpg',
+    'Audi/387.jpg',
+    'Audi/39.jpg',
+    'Audi/391.jpg',
+    'Audi/399.jpg'
+  ];
+
+  // Simple assigned model names — you can change these mappings if you prefer
+  static final Map<String, String> names = Map.fromIterables(
+    images,
+    List<String>.generate(images.length, (i) => 'Audi Model ${i + 1}'),
+  );
+
+  // Post timestamps: some posts are today with varied times to appear in Today section
+  static final Map<String, DateTime> postedAt = () {
+    final now = DateTime.now();
+    final map = <String, DateTime>{};
+    for (var i = 0; i < images.length; i++) {
+      // Make every 5th image posted today at different hours
+      if (i % 5 == 0) {
+        map[images[i]] = DateTime(now.year, now.month, now.day, 8 + (i % 10));
+      } else {
+        map[images[i]] = now.subtract(Duration(days: 1 + (i % 7)));
+      }
+    }
+    return map;
+  }();
+}
